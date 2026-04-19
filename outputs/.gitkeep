@@ -1,0 +1,7 @@
+# This folder is auto-populated when you run self_pruning_nn.py
+# Plots saved here:
+#   gate_distribution_best.png
+#   gate_dist_lam_1eneg5.png
+#   gate_dist_lam_1eneg4.png
+#   gate_dist_lam_1eneg3.png
+#   training_curves.png

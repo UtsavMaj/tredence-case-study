@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.env
+venv/
+env/
+
+# CIFAR-10 dataset (large, auto-downloaded)
+data/
+
+# Outputs are generated on run — optionally track them
+# outputs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
